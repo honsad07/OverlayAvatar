@@ -20,7 +20,7 @@
             <Border Width="200" Height="200" ClipToBounds="True">
                 <Image x:Name="AvatarImage"
                    Stretch="UniformToFill"
-                   Source="/avatars/1_up.png" />
+                   Source="/Avatars/Cloud/Skins/blue.png" />
             </Border>
 
             <Border Background="White" Padding="10" Margin="0,5,0,0">

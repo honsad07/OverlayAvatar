@@ -95,12 +95,52 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
-    <Resource Include="avatars\1_up.png" />
+    <Resource Include="Avatars\Cloud\Faces\normal.png" />
   </ItemGroup>
   <ItemGroup>
-    <Resource Include="avatars\1_ld.png" />
-    <Resource Include="avatars\1_rd.png" />
+    <Resource Include="Avatars\Cloud\Skins\blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Avatars\Cloud\Faces\sleeping.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Avatars\Cloud\Effects\Active\1.png" />
+    <Resource Include="Avatars\Cloud\Effects\Active\2.png" />
+    <Resource Include="Avatars\Cloud\Effects\Active\3.png" />
+    <Resource Include="Avatars\Cloud\Effects\Active\4.png" />
+    <Resource Include="Avatars\Cloud\Effects\Active\5.png" />
+    <Resource Include="Avatars\Cloud\Effects\Active\6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Rain\1.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Rain\2.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Rain\3.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Rain\4.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Rain\5.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Rain\6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\1.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\2.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\3.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\4.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\5.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\6.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\7.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\8.png" />
+    <Resource Include="Avatars\Cloud\Effects\Turbo\Lightning\9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Avatars\Cloud\Effects\AFK\1.png" />
+    <Resource Include="Avatars\Cloud\Effects\AFK\2.png" />
+    <Resource Include="Avatars\Cloud\Effects\AFK\3.png" />
+    <Resource Include="Avatars\Cloud\Effects\AFK\4.png" />
+    <Resource Include="Avatars\Cloud\Effects\AFK\5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Avatars\Cloud\Effects\AFK\6.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
